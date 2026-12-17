@@ -136,3 +136,4 @@ Prerequisites:
 
 11\. Monitor scaling activities and forecasts.
 
+VPC
