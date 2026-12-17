@@ -385,6 +385,46 @@ systemctl
 • While not a separate boot stage itself, it manages the services and boot targets orchestrated by Systemd. For example, you use it to check why a service failed during boot (systemctl status <service>), start/stop daemons, or change the default boot target (e.g., switching between command-line multi-user.target and GUI graphical.target).
 
 
+### ***Basic Commands***
+
+
+1. Navigation & Directory Management
+
+• pwd — Prints the full path of your current working directory.
+• ls — Lists files and folders in the current directory. Use ls -la to view hidden files and detailed permissions.
+• cd [directory] — Changes your current directory. Use cd .. to move up one level or cd ~ to return to your home folder.
+• mkdir [folder] — Creates a new directory.
+• rmdir [folder] — Deletes an empty directory.
+
+2. File Operations
+
+• touch [file] — Creates a new, empty file.
+• cp [source] [destination] — Copies files. Add the -r flag (cp -r) to copy entire directories.
+• mv [source] [destination] — Moves or renames files and directories.
+• rm [file] — Permanently deletes a file. Use rm -r [folder] to delete a directory and all its contents.
+
+3. Viewing & Searching Text
+
+• cat [file] — Displays the entire contents of a file in the terminal.
+• less [file] — Opens a file for page-by-page scrolling (press q to quit).
+• head / tail — Displays the first 10 lines (head) or last 10 lines (tail) of a file.
+• grep "[text]" [file] — Searches for a specific text pattern inside a file or command output.
+
+4. System Info & Processes
+
+• top — Displays a live, real-time view of running processes, CPU load, and memory usage.
+• ps aux — Lists a snapshot of all currently running processes.
+• kill [PID] — Terminates a running process using its Process ID (PID).
+• df -h — Shows available disk space in human-readable format (GB/MB).
+• free -h — Displays total and available RAM.
+
+5. Permissions & Admin
+
+• sudo [command] — Runs a command with superuser (administrator) privileges.
+• chmod [permissions] [file] — Changes read, write, and execute permissions (e.g., chmod 755 script.sh).
+• chown [user] [file] — Changes the owner of a file or directory.
+• man [command] — Opens the built-in manual page explaining how a command works
+
 
 
 
