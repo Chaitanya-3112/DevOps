@@ -1,0 +1,50 @@
+AWS revision
+
+What is Cloud Computing?
+
+Models
+
+Service -> IAAS, PAAS, SAAS
+
+Why AWS -> 40% 300+ services
+
+Region & AZ
+
+EC2 -> IAAS
+AMI, instance type, key-pair, SG, storage, advanced setting
+snapshot
+difference between snapshot and ami
+
+types of ami
+instance store backend there is no snapshot (no volume)->boot->memory
+ebs store-> volumne-> boot-> volume 
+
+RAM temporary memory
+
+instance type
+
+Q. launch windows instance and take its RDP
+
+firewall filters the inbound network
+and outbound is allowed for all the port
+
+Q. What if client have issue that he is unable to take remote access on the ec2 instance?
+-Read only access permission
+-white listing 
+-key pair matching with ssh or not
+-logs from console logs 
+-resources (storage...etc)
+-networking
+-status check
+
+Q. What are types of EBS volume?
+Q. How will you mount EBS volume permanent and temporarily? 
+Q. Logical volume manager(LVM)
+
+0/2, 1/2, 2/2, 3/3(raise the ticket on the behalf of the client)
+
+What is Linux Boot Procedures?
+
+
+
+   
